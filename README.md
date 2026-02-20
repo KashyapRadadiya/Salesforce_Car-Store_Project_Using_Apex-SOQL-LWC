@@ -52,12 +52,12 @@ This project demonstrates:
 ## 📸 Screenshots
 
 ### 🔹 Car Explorer Page
-![Car Explorer Screenshot](images/image1.png)
+![Car Explorer Screenshot](https://github.com/KashyapRadadiya/Salesforce_Car-Store_Project_Using_Apex-SOQL-LWC/blob/main/Images/image1.png)
 
 ---
 
 ### 🔹 Related Cars on Record Page
-![Related Cars Screenshot](images/image2.png)
+![Related Cars Screenshot](https://github.com/KashyapRadadiya/Salesforce_Car-Store_Project_Using_Apex-SOQL-LWC/blob/main/Images/image2.png))
 
 ---
 
