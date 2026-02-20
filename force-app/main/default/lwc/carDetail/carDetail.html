@@ -1,0 +1,51 @@
+<template>
+
+    <lightning-card title="Selected Car" icon-name="utility:section">
+        <template if:true={hasCar}>
+            <lightning-button-icon icon-name="utility:new_window" slot="actions" onclick={navigateToRecord}
+            class="slds-m-around_small">
+        </lightning-button-icon>
+        </template>
+
+        <div class="details-container slds-m-around_small">
+
+            <!-- If Car Selected -->
+            <template if:true={hasCar}>
+
+                <div class="image-section">
+                    <img src={selectedCar.Picture_URL__c} alt="Car Image" />
+                </div>
+
+                <div class="info-section">
+                    <h2>{selectedCar.Name}</h2>
+
+                    <p><strong>Make:</strong> {selectedCar.Make__c}</p>
+                    <p><strong>Category:</strong> {selectedCar.Category__c}</p>
+                    <p><strong>Fuel Type:</strong> {selectedCar.Fuel_Type__c}</p>
+                    <p><strong>Transmission:</strong> {selectedCar.Control__c}</p>
+                    <p><strong>Seats:</strong> {selectedCar.Number_of_Seats__c}</p>
+
+                    <p class="price">
+                        Price: {selectedCar.MSRP__c}
+                    </p>
+
+                    <div class="description">
+                        <strong>Description:</strong>
+                        <p>{selectedCar.Description__c}</p>
+                    </div>
+
+                </div>
+
+            </template>
+
+            <!-- If No Car Selected -->
+            <template if:false={hasCar}>
+                <div class="empty-state">
+                    <p>Select a Car to see details</p>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+
+</template>

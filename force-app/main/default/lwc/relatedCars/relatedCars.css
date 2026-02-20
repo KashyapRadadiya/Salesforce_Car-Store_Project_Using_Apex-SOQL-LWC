@@ -1,0 +1,59 @@
+/* Card container */
+.car-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    border: 1px solid #eef1f6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* Hover effect */
+.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    border-color: #d8e2ff;
+}
+
+/* Image */
+.car-image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+/* Slight zoom on hover */
+.car-card:hover .car-image {
+    transform: scale(1.05);
+}
+
+/* Content section */
+.car-content {
+    padding: 14px 16px 18px 16px;
+}
+
+/* Car name */
+.car-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 4px;
+}
+
+/* Make label */
+.car-make {
+    font-size: 0.75rem;
+    color: #6b7280;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* Price */
+.car-price {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2563eb;
+}

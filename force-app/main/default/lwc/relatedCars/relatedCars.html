@@ -1,0 +1,35 @@
+<template>
+    <lightning-card title="Related Cars" icon-name="utility:section">
+
+        <template if:true={hasCars}>
+            <div class="slds-grid slds-wrap slds-p-around_medium">
+
+                <template for:each={cars} for:item="car">
+
+                    <div key={car.Id} data-id={car.Id} onclick={navigateToCar}
+                        class="slds-col slds-size_1-of-3 slds-p-around_small clickable-card">
+
+                        <div class="car-card">
+                            <img src={car.Picture_URL__c} class="car-image" />
+
+                            <div class="car-content">
+                                <div class="car-title">{car.Name}</div>
+                                <div class="car-make">{car.Make__c}</div>
+                                <div class="car-price">₹ {car.MSRP__c}</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </template>
+
+            </div>
+        </template>
+
+        <template if:false={hasCars}>
+            <div class="slds-p-around_medium">
+                No related cars found.
+            </div>
+        </template>
+
+    </lightning-card>
+</template>

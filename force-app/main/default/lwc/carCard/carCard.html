@@ -1,0 +1,19 @@
+<template>
+    <div class="car-card" onclick={handleSelect}>
+
+        <div class="image-container">
+            <img src={car.Picture_URL__c} alt="Car Image" />
+
+            <div class="price-badge">
+                {car.MSRP__c}
+            </div>
+        </div>
+
+        <div class="car-content">
+            <div class="car-title">
+                {car.Name}
+            </div>
+        </div>
+
+    </div>
+</template>

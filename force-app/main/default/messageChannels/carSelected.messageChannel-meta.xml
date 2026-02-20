@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Car Selected</masterLabel>
+    <isExposed>true</isExposed>
+    <description>Selected car message</description>
+    <lightningMessageFields>
+        <fieldName>car</fieldName>
+        <description>Selected car object</description>
+    </lightningMessageFields>
+</LightningMessageChannel>

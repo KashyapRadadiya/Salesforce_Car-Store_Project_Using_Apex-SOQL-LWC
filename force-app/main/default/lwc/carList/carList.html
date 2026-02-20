@@ -1,0 +1,24 @@
+<template>
+    <div class="grid">
+
+        <template if:true={cars}>
+            <template for:each={cars} for:item="car">
+                <c-car-card key={car.Id} car={car}></c-car-card>
+            </template>
+        </template>
+
+        <template if:false={cars.length}>
+            <div class="no-data-wrapper">
+                <div class="no-data-container">
+                    <p class="no-data-text">
+                        🚘 No matching cars found
+                    </p>
+                    <p class="no-data-subtext">
+                        Try adjusting your filters or search keyword
+                    </p>
+                </div>
+            </div>
+        </template>
+
+    </div>
+</template>

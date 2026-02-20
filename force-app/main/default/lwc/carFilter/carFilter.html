@@ -1,0 +1,24 @@
+<template>
+    <lightning-card title="Filters" icon-name="utility:filterList">
+
+        <div class="slds-p-around_medium">
+
+            <lightning-input type="search" label="Search Car" placeholder="Search here..." value={searchKey}
+                onchange={handleSearchChange} class="slds-m-bottom_medium"></lightning-input>
+
+            <lightning-slider label="Max Price" min="0" max="1000000" step="50000" value={maxPrice}
+                onchange={handlePriceChange}>
+            </lightning-slider>
+
+            <lightning-checkbox-group name="category" label="Category" options={categoryOptions}
+                value={selectedCategories} onchange={handleCategoryChange} class="slds-m-bottom_medium">
+            </lightning-checkbox-group>
+
+            <lightning-checkbox-group name="make" label="Make" options={makeOptions} value={selectedMakes}
+                onchange={handleMakeChange} class="slds-m-bottom_medium">
+            </lightning-checkbox-group>
+
+        </div>
+
+    </lightning-card>
+</template>
